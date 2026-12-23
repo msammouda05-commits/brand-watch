@@ -17,7 +17,7 @@
 | Test purchases | Asks for one, gets a reference like `TP-2026-0007` | Says if it was successful or not, with photos |
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Register] --> B[Add a product]
     B --> C[Search the web]
     C --> D[Most suspicious pages first]
