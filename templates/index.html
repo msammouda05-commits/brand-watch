@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Watch</title>
+<link rel="icon" href="{{ url_for('static', filename='icon.svg') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Brand Watch needs JavaScript. Turn it on and reload the page.</noscript>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

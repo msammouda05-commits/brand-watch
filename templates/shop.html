@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ x.title }}, {{ x.shop }}</title>
+<style>
+@font-face { font-family: Grotesk; src: url("{{ url_for('static', filename='font.woff2') }}"); font-weight: 400 900 }
+* { box-sizing: border-box; margin: 0 }
+body { font: 400 17px/1.5 Grotesk, sans-serif; color: #23191C; background: #fff }
+.note { background: #6D1229; color: #fff; padding: 13px 24px; text-align: center }
+header { padding: 20px 6vw; border-bottom: 1px solid #E3E6EA; font-size: 24px; font-weight: 750; letter-spacing: -.5px }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 44px; padding: 40px 6vw; max-width: 1240px; margin: auto }
+img { width: 100%; border-radius: 10px; display: block }
+h1 { font-size: 34px; line-height: 1.15; font-weight: 650; letter-spacing: -.8px }
+.price { font-size: 30px; font-weight: 700; margin: 18px 0 24px }
+p { margin-bottom: 12px; color: #5F646E }
+</style>
+</head>
+<body>
+<div class="note">This page is made up for the demo. {{ x.shop }} doesn't exist and nothing is for sale.</div>
+<header>{{ x.shop }}</header>
+<main>
+{% if x.thumbnail %}<img src="/photo/{{ x.thumbnail }}" alt="Photo used by the seller">{% endif %}
+<div>
+<h1>{{ x.title }}</h1>
+<div class="price">{% if x.price %}{{ "{:,.0f}".format(x.price) }} {{ x.currency }}{% else %}No price{% endif %}</div>
+{% if x.condition %}<p>Condition: {{ x.condition }}</p>{% endif %}
+<p>Address: {{ x.link }}</p>
+</div>
+</main>
+</body>
+</html>

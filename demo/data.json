@@ -1,0 +1,3186 @@
+[
+ {
+  "name": "Aurevyq",
+  "trusted": [
+   "aurevyq.example",
+   "maisonlumen.example"
+  ],
+  "products": [
+   {
+    "name": "Aurevyq perfume",
+    "code": "AUR-50",
+    "retail": 465.0,
+    "currency": "AED",
+    "photo": "aurevyq.jpg",
+    "focus": {
+     "at": [
+      0.517,
+      0.54
+     ],
+     "wide": 0.31,
+     "clues": []
+    },
+    "listings": [
+     {
+      "title": "Aurevyq perfume 50 ml, factory price",
+      "shop": "LuxLoft",
+      "domain": "luxloft.example",
+      "link": "https://luxloft.example/item/aur-50-101",
+      "thumbnail": "aurevyq-f1.jpg",
+      "price": 56.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.306,
+        0.6
+       ],
+       "wide": 0.27,
+       "clues": [
+        [
+         0.306,
+         0.6,
+         "Paper label, not engraved"
+        ],
+        [
+         0.33,
+         0.22,
+         "Gold cap, should be amber"
+        ],
+        [
+         0.85,
+         0.12,
+         "Thin, torn box"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume 50 ml 1:1",
+      "shop": "MegaFinds",
+      "domain": "megafinds.example",
+      "link": "https://megafinds.example/item/aur-50-102",
+      "thumbnail": "aurevyq-f2.jpg",
+      "price": 65.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.284,
+        0.651
+       ],
+       "wide": 0.313,
+       "clues": [
+        [
+         0.284,
+         0.651,
+         "Paper label, not engraved"
+        ],
+        [
+         0.281,
+         0.21,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume 50 ml AAA",
+      "shop": "KlikMart",
+      "domain": "klikmart.example",
+      "link": "https://klikmart.example/item/aur-50-103",
+      "thumbnail": "aurevyq-f3.jpg",
+      "price": 84.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.282,
+        0.577
+       ],
+       "wide": 0.329,
+       "clues": [
+        [
+         0.282,
+         0.577,
+         "Paper label, not engraved"
+        ],
+        [
+         0.359,
+         0.119,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume, mirror quality",
+      "shop": "Dealora",
+      "domain": "dealora.example",
+      "link": "https://dealora.example/item/aur-50-104",
+      "thumbnail": "aurevyq-f4.jpg",
+      "price": 98.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.238,
+        0.664
+       ],
+       "wide": 0.351,
+       "clues": [
+        [
+         0.238,
+         0.664,
+         "Paper label, not engraved"
+        ],
+        [
+         0.2,
+         0.17,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq inspired perfume 50 ml",
+      "shop": "BuyBarn",
+      "domain": "buybarn.example",
+      "link": "https://buybarn.example/item/aur-50-105",
+      "thumbnail": "aurevyq-f5.jpg",
+      "price": 120.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.277,
+        0.63
+       ],
+       "wide": 0.302,
+       "clues": [
+        [
+         0.277,
+         0.63,
+         "Paper label, not engraved"
+        ],
+        [
+         0.326,
+         0.207,
+         "Gold cap, should be amber"
+        ],
+        [
+         0.914,
+         0.125,
+         "Thin, torn box"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume AUR-50",
+      "shop": "Aurevyq",
+      "domain": "aurevyq.example",
+      "link": "https://aurevyq.example/item/aur-50-106",
+      "thumbnail": "aurevyq.jpg",
+      "price": 465.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.517,
+        0.54
+       ],
+       "wide": 0.31,
+       "clues": []
+      }
+     },
+     {
+      "title": "Aurevyq perfume, new season",
+      "shop": "Maison Lumen",
+      "domain": "maisonlumen.example",
+      "link": "https://maisonlumen.example/item/aur-50-107",
+      "thumbnail": "aurevyq.jpg",
+      "price": 465.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.517,
+        0.54
+       ],
+       "wide": 0.31,
+       "clues": []
+      }
+     },
+     {
+      "title": "Aurevyq perfume, used, very good condition",
+      "shop": "Bazario",
+      "domain": "bazario.example",
+      "link": "https://bazario.example/item/aur-50-108",
+      "thumbnail": "aurevyq-g1.jpg",
+      "price": 295.0,
+      "currency": "AED",
+      "condition": "Used",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.521,
+        0.554
+       ],
+       "wide": 0.347,
+       "clues": []
+      }
+     },
+     {
+      "title": "Aurevyq perfume, new with tags",
+      "shop": "TrendDepo",
+      "domain": "trenddepo.example",
+      "link": "https://trenddepo.example/item/aur-50-109",
+      "thumbnail": "aurevyq-g2.jpg",
+      "price": 410.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.526,
+        0.549
+       ],
+       "wide": 0.366,
+       "clues": []
+      }
+     },
+     {
+      "title": "Aurevyq perfume, gift I never opened",
+      "shop": "SwapNook",
+      "domain": "swapnook.example",
+      "link": "https://swapnook.example/item/aur-50-110",
+      "thumbnail": "aurevyq-g3.jpg",
+      "price": 365.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.528,
+        0.558
+       ],
+       "wide": 0.394,
+       "clues": []
+      }
+     },
+     {
+      "title": "Unboxing my Aurevyq perfume 50 ml",
+      "shop": "VidLoop",
+      "domain": "vidloop.example",
+      "link": "https://vidloop.example/item/aur-50-111",
+      "thumbnail": "aurevyq-g4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.528,
+        0.556
+       ],
+       "wide": 0.353,
+       "clues": []
+      }
+     },
+     {
+      "title": "Where can I buy the Aurevyq perfume 50 ml?",
+      "shop": "Chatterly",
+      "domain": "chatterly.example",
+      "link": "https://chatterly.example/item/aur-50-112",
+      "thumbnail": "aurevyq-f4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.238,
+        0.664
+       ],
+       "wide": 0.351,
+       "clues": [
+        [
+         0.238,
+         0.664,
+         "Paper label, not engraved"
+        ],
+        [
+         0.2,
+         0.17,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume, message us for the price",
+      "shop": "PinGarden",
+      "domain": "pingarden.example",
+      "link": "https://pingarden.example/item/aur-50-113",
+      "thumbnail": "aurevyq-f5.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Page without a price",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.277,
+        0.63
+       ],
+       "wide": 0.302,
+       "clues": [
+        [
+         0.277,
+         0.63,
+         "Paper label, not engraved"
+        ],
+        [
+         0.326,
+         0.207,
+         "Gold cap, should be amber"
+        ],
+        [
+         0.914,
+         0.125,
+         "Thin, torn box"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume, no box",
+      "shop": "Vendora",
+      "domain": "vendora.example",
+      "link": "https://vendora.example/item/aur-50-114",
+      "thumbnail": "aurevyq-f6.jpg",
+      "price": 155.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.284,
+        0.7
+       ],
+       "wide": 0.367,
+       "clues": [
+        [
+         0.284,
+         0.7,
+         "Paper label, not engraved"
+        ],
+        [
+         0.226,
+         0.185,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume, big sale",
+      "shop": "ShopHarbor",
+      "domain": "shopharbor.example",
+      "link": "https://shopharbor.example/item/aur-50-115",
+      "thumbnail": "aurevyq-f7.jpg",
+      "price": 190.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.226,
+        0.56
+       ],
+       "wide": 0.356,
+       "clues": [
+        [
+         0.226,
+         0.56,
+         "Paper label, not engraved"
+        ],
+        [
+         0.336,
+         0.07,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "New perfume 50 ml Aurevyq, last pieces",
+      "shop": "PazarPlus",
+      "domain": "pazarplus.example",
+      "link": "https://pazarplus.example/item/aur-50-116",
+      "thumbnail": "aurevyq-f8.jpg",
+      "price": 240.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.232,
+        0.648
+       ],
+       "wide": 0.324,
+       "clues": [
+        [
+         0.232,
+         0.648,
+         "Paper label, not engraved"
+        ],
+        [
+         0.244,
+         0.191,
+         "Gold cap, should be amber"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Aurevyq perfume AUR-50",
+      "shop": "Gallery Nord",
+      "domain": "gallerynord.example",
+      "link": "https://gallerynord.example/item/aur-50-117",
+      "thumbnail": "aurevyq.jpg",
+      "price": 440.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.517,
+        0.54
+       ],
+       "wide": 0.31,
+       "clues": []
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Fyravo",
+  "trusted": [
+   "fyravo.example",
+   "maisonlumen.example"
+  ],
+  "products": [
+   {
+    "name": "Fyravo headphones",
+    "code": "FYR-200",
+    "retail": 399.0,
+    "currency": "AED",
+    "photo": "fyravo.jpg",
+    "focus": {
+     "at": [
+      0.295,
+      0.225
+     ],
+     "wide": 0.31,
+     "clues": []
+    },
+    "listings": [
+     {
+      "title": "Fyravo headphones 1:1",
+      "shop": "MegaFinds",
+      "domain": "megafinds.example",
+      "link": "https://megafinds.example/item/fyr-200-101",
+      "thumbnail": "fyravo-f1.jpg",
+      "price": 53.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.34,
+        0.17
+       ],
+       "wide": 0.34,
+       "clues": [
+        [
+         0.34,
+         0.17,
+         "White box, should be black"
+        ],
+        [
+         0.12,
+         0.13,
+         "Crushed corners"
+        ],
+        [
+         0.4,
+         0.7,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones AAA",
+      "shop": "KlikMart",
+      "domain": "klikmart.example",
+      "link": "https://klikmart.example/item/fyr-200-102",
+      "thumbnail": "fyravo-f2.jpg",
+      "price": 61.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.288,
+        0.151
+       ],
+       "wide": 0.394,
+       "clues": [
+        [
+         0.288,
+         0.151,
+         "White box, should be black"
+        ],
+        [
+         0.4,
+         0.76,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones, mirror quality",
+      "shop": "Dealora",
+      "domain": "dealora.example",
+      "link": "https://dealora.example/item/fyr-200-103",
+      "thumbnail": "fyravo-f3.jpg",
+      "price": 77.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.378,
+        0.059
+       ],
+       "wide": 0.415,
+       "clues": [
+        [
+         0.383,
+         0.71,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo inspired headphones",
+      "shop": "BuyBarn",
+      "domain": "buybarn.example",
+      "link": "https://buybarn.example/item/fyr-200-104",
+      "thumbnail": "fyravo-f4.jpg",
+      "price": 89.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.204,
+        0.104
+       ],
+       "wide": 0.442,
+       "clues": [
+        [
+         0.204,
+         0.104,
+         "White box, should be black"
+        ],
+        [
+         0.377,
+         0.776,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones, no box",
+      "shop": "Vendora",
+      "domain": "vendora.example",
+      "link": "https://vendora.example/item/fyr-200-105",
+      "thumbnail": "fyravo-f5.jpg",
+      "price": 110.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.34,
+        0.152
+       ],
+       "wide": 0.381,
+       "clues": [
+        [
+         0.34,
+         0.152,
+         "White box, should be black"
+        ],
+        [
+         0.097,
+         0.094,
+         "Crushed corners"
+        ],
+        [
+         0.376,
+         0.748,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones FYR-200",
+      "shop": "Fyravo",
+      "domain": "fyravo.example",
+      "link": "https://fyravo.example/item/fyr-200-106",
+      "thumbnail": "fyravo.jpg",
+      "price": 399.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.295,
+        0.225
+       ],
+       "wide": 0.31,
+       "clues": []
+      }
+     },
+     {
+      "title": "Fyravo headphones, new season",
+      "shop": "Maison Lumen",
+      "domain": "maisonlumen.example",
+      "link": "https://maisonlumen.example/item/fyr-200-107",
+      "thumbnail": "fyravo.jpg",
+      "price": 399.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.295,
+        0.225
+       ],
+       "wide": 0.31,
+       "clues": []
+      }
+     },
+     {
+      "title": "Fyravo headphones, pre-owned, very good condition",
+      "shop": "Bazario",
+      "domain": "bazario.example",
+      "link": "https://bazario.example/item/fyr-200-108",
+      "thumbnail": "fyravo-g1.jpg",
+      "price": 250.0,
+      "currency": "AED",
+      "condition": "Used",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.255,
+        0.214
+       ],
+       "wide": 0.347,
+       "clues": []
+      }
+     },
+     {
+      "title": "Fyravo headphones, new with tags",
+      "shop": "TrendDepo",
+      "domain": "trenddepo.example",
+      "link": "https://trenddepo.example/item/fyr-200-109",
+      "thumbnail": "fyravo-g2.jpg",
+      "price": 350.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.297,
+        0.156
+       ],
+       "wide": 0.366,
+       "clues": []
+      }
+     },
+     {
+      "title": "Fyravo headphones, gift I never opened",
+      "shop": "SwapNook",
+      "domain": "swapnook.example",
+      "link": "https://swapnook.example/item/fyr-200-110",
+      "thumbnail": "fyravo-g3.jpg",
+      "price": 315.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.199,
+        0.195
+       ],
+       "wide": 0.394,
+       "clues": []
+      }
+     },
+     {
+      "title": "Unboxing my Fyravo headphones",
+      "shop": "VidLoop",
+      "domain": "vidloop.example",
+      "link": "https://vidloop.example/item/fyr-200-111",
+      "thumbnail": "fyravo-g4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.287,
+        0.189
+       ],
+       "wide": 0.353,
+       "clues": []
+      }
+     },
+     {
+      "title": "Where can I buy Fyravo headphones?",
+      "shop": "Chatterly",
+      "domain": "chatterly.example",
+      "link": "https://chatterly.example/item/fyr-200-112",
+      "thumbnail": "fyravo-f4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.204,
+        0.104
+       ],
+       "wide": 0.442,
+       "clues": [
+        [
+         0.204,
+         0.104,
+         "White box, should be black"
+        ],
+        [
+         0.377,
+         0.776,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones, message us for the price",
+      "shop": "PinGarden",
+      "domain": "pingarden.example",
+      "link": "https://pingarden.example/item/fyr-200-113",
+      "thumbnail": "fyravo-f5.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Page without a price",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.34,
+        0.152
+       ],
+       "wide": 0.381,
+       "clues": [
+        [
+         0.34,
+         0.152,
+         "White box, should be black"
+        ],
+        [
+         0.097,
+         0.094,
+         "Crushed corners"
+        ],
+        [
+         0.376,
+         0.748,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones, big sale",
+      "shop": "ShopHarbor",
+      "domain": "shopharbor.example",
+      "link": "https://shopharbor.example/item/fyr-200-114",
+      "thumbnail": "fyravo-f6.jpg",
+      "price": 135.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.228,
+        0.116
+       ],
+       "wide": 0.462,
+       "clues": [
+        [
+         0.228,
+         0.116,
+         "White box, should be black"
+        ],
+        [
+         0.433,
+         0.811,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "New headphones Fyravo, last pieces",
+      "shop": "PazarPlus",
+      "domain": "pazarplus.example",
+      "link": "https://pazarplus.example/item/fyr-200-115",
+      "thumbnail": "fyravo-f7.jpg",
+      "price": 170.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.36,
+        0.007
+       ],
+       "wide": 0.449,
+       "clues": [
+        [
+         0.328,
+         0.71,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones, factory price",
+      "shop": "SouqLane",
+      "domain": "souqlane.example",
+      "link": "https://souqlane.example/item/fyr-200-116",
+      "thumbnail": "fyravo-f8.jpg",
+      "price": 215.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.254,
+        0.131
+       ],
+       "wide": 0.408,
+       "clues": [
+        [
+         0.254,
+         0.131,
+         "White box, should be black"
+        ],
+        [
+         0.348,
+         0.764,
+         "Wrinkled ear pads"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Fyravo headphones FYR-200",
+      "shop": "Gallery Nord",
+      "domain": "gallerynord.example",
+      "link": "https://gallerynord.example/item/fyr-200-117",
+      "thumbnail": "fyravo.jpg",
+      "price": 380.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.295,
+        0.225
+       ],
+       "wide": 0.31,
+       "clues": []
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Nuvyq",
+  "trusted": [
+   "nuvyq.example",
+   "maisonlumen.example"
+  ],
+  "products": [
+   {
+    "name": "Nuvyq lipstick",
+    "code": "NUV-07",
+    "retail": 90.0,
+    "currency": "AED",
+    "photo": "nuvyq.jpg",
+    "focus": {
+     "at": [
+      0.48,
+      0.625
+     ],
+     "wide": 0.18,
+     "clues": []
+    },
+    "listings": [
+     {
+      "title": "Nuvyq lipstick AAA",
+      "shop": "KlikMart",
+      "domain": "klikmart.example",
+      "link": "https://klikmart.example/item/nuv-07-101",
+      "thumbnail": "nuvyq-f1.jpg",
+      "price": 13.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.44,
+        0.75
+       ],
+       "wide": 0.17,
+       "clues": [
+        [
+         0.42,
+         0.4,
+         "Silver, should be gold"
+        ],
+        [
+         0.44,
+         0.75,
+         "No gold pattern"
+        ],
+        [
+         0.49,
+         0.85,
+         "Paint coming off"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, mirror quality",
+      "shop": "Dealora",
+      "domain": "dealora.example",
+      "link": "https://dealora.example/item/nuv-07-102",
+      "thumbnail": "nuvyq-f2.jpg",
+      "price": 15.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.451,
+        0.814
+       ],
+       "wide": 0.197,
+       "clues": [
+        [
+         0.399,
+         0.411,
+         "Silver, should be gold"
+        ],
+        [
+         0.451,
+         0.814,
+         "No gold pattern"
+        ],
+        [
+         0.517,
+         0.926,
+         "Paint coming off"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq inspired lipstick",
+      "shop": "BuyBarn",
+      "domain": "buybarn.example",
+      "link": "https://buybarn.example/item/nuv-07-103",
+      "thumbnail": "nuvyq-f3.jpg",
+      "price": 19.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.425,
+        0.776
+       ],
+       "wide": 0.207,
+       "clues": [
+        [
+         0.446,
+         0.348,
+         "Silver, should be gold"
+        ],
+        [
+         0.425,
+         0.776,
+         "No gold pattern"
+        ],
+        [
+         0.473,
+         0.903,
+         "Paint coming off"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, no box",
+      "shop": "Vendora",
+      "domain": "vendora.example",
+      "link": "https://vendora.example/item/nuv-07-104",
+      "thumbnail": "nuvyq-f4.jpg",
+      "price": 21.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.438,
+        0.833
+       ],
+       "wide": 0.221,
+       "clues": [
+        [
+         0.349,
+         0.386,
+         "Silver, should be gold"
+        ],
+        [
+         0.438,
+         0.833,
+         "No gold pattern"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, big sale",
+      "shop": "ShopHarbor",
+      "domain": "shopharbor.example",
+      "link": "https://shopharbor.example/item/nuv-07-105",
+      "thumbnail": "nuvyq-f5.jpg",
+      "price": 26.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.418,
+        0.806
+       ],
+       "wide": 0.19,
+       "clues": [
+        [
+         0.416,
+         0.413,
+         "Silver, should be gold"
+        ],
+        [
+         0.418,
+         0.806,
+         "No gold pattern"
+        ],
+        [
+         0.468,
+         0.921,
+         "Paint coming off"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick NUV-07",
+      "shop": "Nuvyq",
+      "domain": "nuvyq.example",
+      "link": "https://nuvyq.example/item/nuv-07-106",
+      "thumbnail": "nuvyq.jpg",
+      "price": 90.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.48,
+        0.625
+       ],
+       "wide": 0.18,
+       "clues": []
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, new season",
+      "shop": "Maison Lumen",
+      "domain": "maisonlumen.example",
+      "link": "https://maisonlumen.example/item/nuv-07-107",
+      "thumbnail": "nuvyq.jpg",
+      "price": 90.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.48,
+        0.625
+       ],
+       "wide": 0.18,
+       "clues": []
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, used, very good condition",
+      "shop": "Bazario",
+      "domain": "bazario.example",
+      "link": "https://bazario.example/item/nuv-07-108",
+      "thumbnail": "nuvyq-g1.jpg",
+      "price": 57.0,
+      "currency": "AED",
+      "condition": "Used",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.485,
+        0.651
+       ],
+       "wide": 0.202,
+       "clues": []
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, new with tags",
+      "shop": "TrendDepo",
+      "domain": "trenddepo.example",
+      "link": "https://trenddepo.example/item/nuv-07-109",
+      "thumbnail": "nuvyq-g2.jpg",
+      "price": 79.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.474,
+        0.645
+       ],
+       "wide": 0.212,
+       "clues": []
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, gift I never opened",
+      "shop": "SwapNook",
+      "domain": "swapnook.example",
+      "link": "https://swapnook.example/item/nuv-07-110",
+      "thumbnail": "nuvyq-g3.jpg",
+      "price": 71.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.494,
+        0.671
+       ],
+       "wide": 0.229,
+       "clues": []
+      }
+     },
+     {
+      "title": "Unboxing my Nuvyq lipstick",
+      "shop": "VidLoop",
+      "domain": "vidloop.example",
+      "link": "https://vidloop.example/item/nuv-07-111",
+      "thumbnail": "nuvyq-g4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.482,
+        0.652
+       ],
+       "wide": 0.205,
+       "clues": []
+      }
+     },
+     {
+      "title": "Where can I buy the Nuvyq lipstick?",
+      "shop": "Chatterly",
+      "domain": "chatterly.example",
+      "link": "https://chatterly.example/item/nuv-07-112",
+      "thumbnail": "nuvyq-f4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.438,
+        0.833
+       ],
+       "wide": 0.221,
+       "clues": [
+        [
+         0.349,
+         0.386,
+         "Silver, should be gold"
+        ],
+        [
+         0.438,
+         0.833,
+         "No gold pattern"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, message us for the price",
+      "shop": "PinGarden",
+      "domain": "pingarden.example",
+      "link": "https://pingarden.example/item/nuv-07-113",
+      "thumbnail": "nuvyq-f5.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Page without a price",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.418,
+        0.806
+       ],
+       "wide": 0.19,
+       "clues": [
+        [
+         0.416,
+         0.413,
+         "Silver, should be gold"
+        ],
+        [
+         0.418,
+         0.806,
+         "No gold pattern"
+        ],
+        [
+         0.468,
+         0.921,
+         "Paint coming off"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "New lipstick Nuvyq, last pieces",
+      "shop": "PazarPlus",
+      "domain": "pazarplus.example",
+      "link": "https://pazarplus.example/item/nuv-07-114",
+      "thumbnail": "nuvyq-f6.jpg",
+      "price": 32.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.499,
+        0.869
+       ],
+       "wide": 0.231,
+       "clues": [
+        [
+         0.389,
+         0.405,
+         "Silver, should be gold"
+        ],
+        [
+         0.499,
+         0.869,
+         "No gold pattern"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick, factory price",
+      "shop": "SouqLane",
+      "domain": "souqlane.example",
+      "link": "https://souqlane.example/item/nuv-07-115",
+      "thumbnail": "nuvyq-f7.jpg",
+      "price": 39.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.37,
+        0.784
+       ],
+       "wide": 0.224,
+       "clues": [
+        [
+         0.416,
+         0.323,
+         "Silver, should be gold"
+        ],
+        [
+         0.37,
+         0.784,
+         "No gold pattern"
+        ],
+        [
+         0.415,
+         0.924,
+         "Paint coming off"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick 1:1",
+      "shop": "OutletNest",
+      "domain": "outletnest.example",
+      "link": "https://outletnest.example/item/nuv-07-116",
+      "thumbnail": "nuvyq-f8.jpg",
+      "price": 49.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.399,
+        0.822
+       ],
+       "wide": 0.204,
+       "clues": [
+        [
+         0.36,
+         0.403,
+         "Silver, should be gold"
+        ],
+        [
+         0.399,
+         0.822,
+         "No gold pattern"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Nuvyq lipstick NUV-07",
+      "shop": "Gallery Nord",
+      "domain": "gallerynord.example",
+      "link": "https://gallerynord.example/item/nuv-07-117",
+      "thumbnail": "nuvyq.jpg",
+      "price": 86.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.48,
+        0.625
+       ],
+       "wide": 0.18,
+       "clues": []
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vynqora",
+  "trusted": [
+   "vynqora.example",
+   "maisonlumen.example"
+  ],
+  "products": [
+   {
+    "name": "Vynqora watch",
+    "code": "VYN-40",
+    "retail": 800.0,
+    "currency": "AED",
+    "photo": "vynqora.jpg",
+    "focus": {
+     "at": [
+      0.507,
+      0.325
+     ],
+     "wide": 0.14,
+     "clues": []
+    },
+    "listings": [
+     {
+      "title": "Vynqora watch, mirror quality",
+      "shop": "Dealora",
+      "domain": "dealora.example",
+      "link": "https://dealora.example/item/vyn-40-101",
+      "thumbnail": "vynqora-f1.jpg",
+      "price": 96.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.515,
+        0.42
+       ],
+       "wide": 0.15,
+       "clues": [
+        [
+         0.515,
+         0.45,
+         "White dial, should be blue"
+        ],
+        [
+         0.27,
+         0.57,
+         "Gold is peeling"
+        ],
+        [
+         0.56,
+         0.09,
+         "Broken strap"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora inspired watch",
+      "shop": "BuyBarn",
+      "domain": "buybarn.example",
+      "link": "https://buybarn.example/item/vyn-40-102",
+      "thumbnail": "vynqora-f2.jpg",
+      "price": 110.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.511,
+        0.426
+       ],
+       "wide": 0.174,
+       "clues": [
+        [
+         0.513,
+         0.461,
+         "White dial, should be blue"
+        ],
+        [
+         0.24,
+         0.62,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch, no box",
+      "shop": "Vendora",
+      "domain": "vendora.example",
+      "link": "https://vendora.example/item/vyn-40-103",
+      "thumbnail": "vynqora-f3.jpg",
+      "price": 145.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.558,
+        0.385
+       ],
+       "wide": 0.183,
+       "clues": [
+        [
+         0.555,
+         0.421,
+         "White dial, should be blue"
+        ],
+        [
+         0.242,
+         0.536,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch, big sale",
+      "shop": "ShopHarbor",
+      "domain": "shopharbor.example",
+      "link": "https://shopharbor.example/item/vyn-40-104",
+      "thumbnail": "vynqora-f4.jpg",
+      "price": 170.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.475,
+        0.394
+       ],
+       "wide": 0.195,
+       "clues": [
+        [
+         0.48,
+         0.433,
+         "White dial, should be blue"
+        ],
+        [
+         0.187,
+         0.632,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "New watch Vynqora, last pieces",
+      "shop": "PazarPlus",
+      "domain": "pazarplus.example",
+      "link": "https://pazarplus.example/item/vyn-40-105",
+      "thumbnail": "vynqora-f5.jpg",
+      "price": 210.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.521,
+        0.441
+       ],
+       "wide": 0.168,
+       "clues": [
+        [
+         0.52,
+         0.475,
+         "White dial, should be blue"
+        ],
+        [
+         0.239,
+         0.595,
+         "Gold is peeling"
+        ],
+        [
+         0.591,
+         0.075,
+         "Broken strap"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch VYN-40",
+      "shop": "Vynqora",
+      "domain": "vynqora.example",
+      "link": "https://vynqora.example/item/vyn-40-106",
+      "thumbnail": "vynqora.jpg",
+      "price": 800.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.507,
+        0.325
+       ],
+       "wide": 0.14,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vynqora watch, new season",
+      "shop": "Maison Lumen",
+      "domain": "maisonlumen.example",
+      "link": "https://maisonlumen.example/item/vyn-40-107",
+      "thumbnail": "vynqora.jpg",
+      "price": 800.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.507,
+        0.325
+       ],
+       "wide": 0.14,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vynqora watch, pre-owned, very good condition",
+      "shop": "Bazario",
+      "domain": "bazario.example",
+      "link": "https://bazario.example/item/vyn-40-108",
+      "thumbnail": "vynqora-g1.jpg",
+      "price": 505.0,
+      "currency": "AED",
+      "condition": "Used",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.498,
+        0.314
+       ],
+       "wide": 0.157,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vynqora watch, new with tags",
+      "shop": "TrendDepo",
+      "domain": "trenddepo.example",
+      "link": "https://trenddepo.example/item/vyn-40-109",
+      "thumbnail": "vynqora-g2.jpg",
+      "price": 705.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.536,
+        0.295
+       ],
+       "wide": 0.165,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vynqora watch, gift I never opened",
+      "shop": "SwapNook",
+      "domain": "swapnook.example",
+      "link": "https://swapnook.example/item/vyn-40-110",
+      "thumbnail": "vynqora-g3.jpg",
+      "price": 630.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.482,
+        0.288
+       ],
+       "wide": 0.178,
+       "clues": []
+      }
+     },
+     {
+      "title": "Unboxing my Vynqora watch",
+      "shop": "VidLoop",
+      "domain": "vidloop.example",
+      "link": "https://vidloop.example/item/vyn-40-111",
+      "thumbnail": "vynqora-g4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.525,
+        0.311
+       ],
+       "wide": 0.16,
+       "clues": []
+      }
+     },
+     {
+      "title": "Where can I buy the Vynqora watch?",
+      "shop": "Chatterly",
+      "domain": "chatterly.example",
+      "link": "https://chatterly.example/item/vyn-40-112",
+      "thumbnail": "vynqora-f4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.475,
+        0.394
+       ],
+       "wide": 0.195,
+       "clues": [
+        [
+         0.48,
+         0.433,
+         "White dial, should be blue"
+        ],
+        [
+         0.187,
+         0.632,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch, message us for the price",
+      "shop": "PinGarden",
+      "domain": "pingarden.example",
+      "link": "https://pingarden.example/item/vyn-40-113",
+      "thumbnail": "vynqora-f5.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Page without a price",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.521,
+        0.441
+       ],
+       "wide": 0.168,
+       "clues": [
+        [
+         0.52,
+         0.475,
+         "White dial, should be blue"
+        ],
+        [
+         0.239,
+         0.595,
+         "Gold is peeling"
+        ],
+        [
+         0.591,
+         0.075,
+         "Broken strap"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch, factory price",
+      "shop": "SouqLane",
+      "domain": "souqlane.example",
+      "link": "https://souqlane.example/item/vyn-40-114",
+      "thumbnail": "vynqora-f6.jpg",
+      "price": 265.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.521,
+        0.409
+       ],
+       "wide": 0.204,
+       "clues": [
+        [
+         0.528,
+         0.449,
+         "White dial, should be blue"
+        ],
+        [
+         0.228,
+         0.668,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch 1:1",
+      "shop": "OutletNest",
+      "domain": "outletnest.example",
+      "link": "https://outletnest.example/item/vyn-40-115",
+      "thumbnail": "vynqora-f7.jpg",
+      "price": 330.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.536,
+        0.369
+       ],
+       "wide": 0.198,
+       "clues": [
+        [
+         0.53,
+         0.408,
+         "White dial, should be blue"
+        ],
+        [
+         0.186,
+         0.514,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch AAA",
+      "shop": "LuxLoft",
+      "domain": "luxloft.example",
+      "link": "https://luxloft.example/item/vyn-40-116",
+      "thumbnail": "vynqora-f8.jpg",
+      "price": 415.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.475,
+        0.423
+       ],
+       "wide": 0.18,
+       "clues": [
+        [
+         0.476,
+         0.459,
+         "White dial, should be blue"
+        ],
+        [
+         0.187,
+         0.614,
+         "Gold is peeling"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vynqora watch VYN-40",
+      "shop": "Gallery Nord",
+      "domain": "gallerynord.example",
+      "link": "https://gallerynord.example/item/vyn-40-117",
+      "thumbnail": "vynqora.jpg",
+      "price": 760.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.507,
+        0.325
+       ],
+       "wide": 0.14,
+       "clues": []
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vyrello",
+  "trusted": [
+   "vyrello.example",
+   "maisonlumen.example"
+  ],
+  "products": [
+   {
+    "name": "Vyrello tote",
+    "code": "VYR-12",
+    "retail": 1690.0,
+    "currency": "AED",
+    "photo": "vyrello.jpg",
+    "focus": {
+     "at": [
+      0.465,
+      0.69
+     ],
+     "wide": 0.13,
+     "clues": []
+    },
+    "listings": [
+     {
+      "title": "Vyrello bag, factory price",
+      "shop": "LuxLoft",
+      "domain": "luxloft.example",
+      "link": "https://luxloft.example/item/vyr-12-101",
+      "thumbnail": "vyrello-f1.jpg",
+      "price": 210.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.524,
+        0.438
+       ],
+       "wide": 0.26,
+       "clues": [
+        [
+         0.524,
+         0.438,
+         "Name in the wrong place"
+        ],
+        [
+         0.137,
+         0.783,
+         "Loose threads"
+        ],
+        [
+         0.837,
+         0.658,
+         "Empty tag"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello bag 1:1",
+      "shop": "Vendora",
+      "domain": "vendora.example",
+      "link": "https://vendora.example/item/vyr-12-102",
+      "thumbnail": "vyrello-f2.jpg",
+      "price": 260.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.555,
+        0.455
+       ],
+       "wide": 0.17,
+       "clues": [
+        [
+         0.555,
+         0.455,
+         "Name on a metal plate"
+        ],
+        [
+         0.14,
+         0.64,
+         "Crooked stitching"
+        ],
+        [
+         0.42,
+         0.7,
+         "Thin, creased material"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello bag AAA",
+      "shop": "MegaFinds",
+      "domain": "megafinds.example",
+      "link": "https://megafinds.example/item/vyr-12-103",
+      "thumbnail": "vyrello-f3.jpg",
+      "price": 325.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.523,
+        0.446
+       ],
+       "wide": 0.302,
+       "clues": [
+        [
+         0.523,
+         0.446,
+         "Name in the wrong place"
+        ],
+        [
+         0.103,
+         0.877,
+         "Loose threads"
+        ],
+        [
+         0.903,
+         0.676,
+         "Empty tag"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello tote, mirror quality",
+      "shop": "KlikMart",
+      "domain": "klikmart.example",
+      "link": "https://klikmart.example/item/vyr-12-104",
+      "thumbnail": "vyrello-f4.jpg",
+      "price": 375.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.56,
+        0.463
+       ],
+       "wide": 0.197,
+       "clues": [
+        [
+         0.56,
+         0.463,
+         "Name on a metal plate"
+        ],
+        [
+         0.095,
+         0.711,
+         "Crooked stitching"
+        ],
+        [
+         0.424,
+         0.758,
+         "Thin, creased material"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello inspired bag",
+      "shop": "Dealora",
+      "domain": "dealora.example",
+      "link": "https://dealora.example/item/vyr-12-105",
+      "thumbnail": "vyrello-f5.jpg",
+      "price": 460.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.567,
+        0.408
+       ],
+       "wide": 0.317,
+       "clues": [
+        [
+         0.567,
+         0.408,
+         "Name in the wrong place"
+        ],
+        [
+         0.919,
+         0.715,
+         "Empty tag"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello tote VYR-12",
+      "shop": "Vyrello",
+      "domain": "vyrello.example",
+      "link": "https://vyrello.example/item/vyr-12-106",
+      "thumbnail": "vyrello.jpg",
+      "price": 1690.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.465,
+        0.69
+       ],
+       "wide": 0.13,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vyrello tote, new season",
+      "shop": "Maison Lumen",
+      "domain": "maisonlumen.example",
+      "link": "https://maisonlumen.example/item/vyr-12-107",
+      "thumbnail": "vyrello.jpg",
+      "price": 1690.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.465,
+        0.69
+       ],
+       "wide": 0.13,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vyrello tote, pre-owned, very good condition",
+      "shop": "Bazario",
+      "domain": "bazario.example",
+      "link": "https://bazario.example/item/vyr-12-108",
+      "thumbnail": "vyrello-g1.jpg",
+      "price": 1065.0,
+      "currency": "AED",
+      "condition": "Used",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.472,
+        0.725
+       ],
+       "wide": 0.146,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vyrello tote, new with tags",
+      "shop": "TrendDepo",
+      "domain": "trenddepo.example",
+      "link": "https://trenddepo.example/item/vyr-12-109",
+      "thumbnail": "vyrello-g2.jpg",
+      "price": 1485.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.449,
+        0.72
+       ],
+       "wide": 0.153,
+       "clues": []
+      }
+     },
+     {
+      "title": "Vyrello tote, gift I never opened",
+      "shop": "SwapNook",
+      "domain": "swapnook.example",
+      "link": "https://swapnook.example/item/vyr-12-110",
+      "thumbnail": "vyrello-g3.jpg",
+      "price": 1335.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.485,
+        0.755
+       ],
+       "wide": 0.165,
+       "clues": []
+      }
+     },
+     {
+      "title": "Unboxing my Vyrello bag",
+      "shop": "VidLoop",
+      "domain": "vidloop.example",
+      "link": "https://vidloop.example/item/vyr-12-111",
+      "thumbnail": "vyrello-g4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.463,
+        0.725
+       ],
+       "wide": 0.148,
+       "clues": []
+      }
+     },
+     {
+      "title": "Where can I buy the Vyrello bag?",
+      "shop": "Chatterly",
+      "domain": "chatterly.example",
+      "link": "https://chatterly.example/item/vyr-12-112",
+      "thumbnail": "vyrello-f4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.56,
+        0.463
+       ],
+       "wide": 0.197,
+       "clues": [
+        [
+         0.56,
+         0.463,
+         "Name on a metal plate"
+        ],
+        [
+         0.095,
+         0.711,
+         "Crooked stitching"
+        ],
+        [
+         0.424,
+         0.758,
+         "Thin, creased material"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello tote, message us for the price",
+      "shop": "PinGarden",
+      "domain": "pingarden.example",
+      "link": "https://pingarden.example/item/vyr-12-113",
+      "thumbnail": "vyrello-f5.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Page without a price",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.567,
+        0.408
+       ],
+       "wide": 0.317,
+       "clues": [
+        [
+         0.567,
+         0.408,
+         "Name in the wrong place"
+        ],
+        [
+         0.919,
+         0.715,
+         "Empty tag"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello tote, no box",
+      "shop": "BuyBarn",
+      "domain": "buybarn.example",
+      "link": "https://buybarn.example/item/vyr-12-114",
+      "thumbnail": "vyrello-f6.jpg",
+      "price": 580.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.602,
+        0.432
+       ],
+       "wide": 0.207,
+       "clues": [
+        [
+         0.602,
+         0.432,
+         "Name on a metal plate"
+        ],
+        [
+         0.075,
+         0.604,
+         "Crooked stitching"
+        ],
+        [
+         0.407,
+         0.712,
+         "Thin, creased material"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello tote, big sale",
+      "shop": "ShopHarbor",
+      "domain": "shopharbor.example",
+      "link": "https://shopharbor.example/item/vyr-12-115",
+      "thumbnail": "vyrello-f7.jpg",
+      "price": 715.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.49,
+        0.416
+       ],
+       "wide": 0.338,
+       "clues": [
+        [
+         0.49,
+         0.416,
+         "Name in the wrong place"
+        ],
+        [
+         0.933,
+         0.642,
+         "Empty tag"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "New bag Vyrello, last pieces",
+      "shop": "PazarPlus",
+      "domain": "pazarplus.example",
+      "link": "https://pazarplus.example/item/vyr-12-116",
+      "thumbnail": "vyrello-f8.jpg",
+      "price": 900.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.533,
+        0.432
+       ],
+       "wide": 0.221,
+       "clues": [
+        [
+         0.533,
+         0.432,
+         "Name on a metal plate"
+        ],
+        [
+         0.403,
+         0.772,
+         "Thin, creased material"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Vyrello tote VYR-12",
+      "shop": "Gallery Nord",
+      "domain": "gallerynord.example",
+      "link": "https://gallerynord.example/item/vyr-12-117",
+      "thumbnail": "vyrello.jpg",
+      "price": 1605.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.465,
+        0.69
+       ],
+       "wide": 0.13,
+       "clues": []
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Zorvexa",
+  "trusted": [
+   "zorvexa.example",
+   "maisonlumen.example"
+  ],
+  "products": [
+   {
+    "name": "Zorvexa sneakers",
+    "code": "ZOR-01",
+    "retail": 620.0,
+    "currency": "AED",
+    "photo": "zorvexa.jpg",
+    "focus": {
+     "at": [
+      0.69,
+      0.565
+     ],
+     "wide": 0.13,
+     "clues": []
+    },
+    "listings": [
+     {
+      "title": "Zorvexa sneakers, no box",
+      "shop": "Vendora",
+      "domain": "vendora.example",
+      "link": "https://vendora.example/item/zor-01-101",
+      "thumbnail": "zorvexa-f1.jpg",
+      "price": 91.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.33,
+        0.46
+       ],
+       "wide": 0.17,
+       "clues": [
+        [
+         0.24,
+         0.57,
+         "Glue is visible"
+        ],
+        [
+         0.08,
+         0.37,
+         "Heel should be blue"
+        ],
+        [
+         0.55,
+         0.7,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, big sale",
+      "shop": "ShopHarbor",
+      "domain": "shopharbor.example",
+      "link": "https://shopharbor.example/item/zor-01-102",
+      "thumbnail": "zorvexa-f2.jpg",
+      "price": 105.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.3,
+        0.487
+       ],
+       "wide": 0.197,
+       "clues": [
+        [
+         0.205,
+         0.622,
+         "Glue is visible"
+        ],
+        [
+         0.574,
+         0.747,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "New sneakers Zorvexa, last pieces",
+      "shop": "PazarPlus",
+      "domain": "pazarplus.example",
+      "link": "https://pazarplus.example/item/zor-01-103",
+      "thumbnail": "zorvexa-f3.jpg",
+      "price": 130.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.329,
+        0.41
+       ],
+       "wide": 0.207,
+       "clues": [
+        [
+         0.206,
+         0.532,
+         "Glue is visible"
+        ],
+        [
+         0.565,
+         0.729,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, factory price",
+      "shop": "SouqLane",
+      "domain": "souqlane.example",
+      "link": "https://souqlane.example/item/zor-01-104",
+      "thumbnail": "zorvexa-f4.jpg",
+      "price": 145.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.244,
+        0.479
+       ],
+       "wide": 0.221,
+       "clues": [
+        [
+         0.148,
+         0.637,
+         "Glue is visible"
+        ],
+        [
+         0.571,
+         0.748,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers 1:1",
+      "shop": "OutletNest",
+      "domain": "outletnest.example",
+      "link": "https://outletnest.example/item/zor-01-105",
+      "thumbnail": "zorvexa-f5.jpg",
+      "price": 175.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.312,
+        0.475
+       ],
+       "wide": 0.19,
+       "clues": [
+        [
+         0.205,
+         0.593,
+         "Glue is visible"
+        ],
+        [
+         0.544,
+         0.757,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers ZOR-01",
+      "shop": "Zorvexa",
+      "domain": "zorvexa.example",
+      "link": "https://zorvexa.example/item/zor-01-106",
+      "thumbnail": "zorvexa.jpg",
+      "price": 620.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.69,
+        0.565
+       ],
+       "wide": 0.13,
+       "clues": []
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, new season",
+      "shop": "Maison Lumen",
+      "domain": "maisonlumen.example",
+      "link": "https://maisonlumen.example/item/zor-01-107",
+      "thumbnail": "zorvexa.jpg",
+      "price": 620.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.69,
+        0.565
+       ],
+       "wide": 0.13,
+       "clues": []
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, pre-owned, very good condition",
+      "shop": "Bazario",
+      "domain": "bazario.example",
+      "link": "https://bazario.example/item/zor-01-108",
+      "thumbnail": "zorvexa-g1.jpg",
+      "price": 390.0,
+      "currency": "AED",
+      "condition": "Used",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.716,
+        0.572
+       ],
+       "wide": 0.146,
+       "clues": []
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, new with tags",
+      "shop": "TrendDepo",
+      "domain": "trenddepo.example",
+      "link": "https://trenddepo.example/item/zor-01-109",
+      "thumbnail": "zorvexa-g2.jpg",
+      "price": 545.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.727,
+        0.596
+       ],
+       "wide": 0.153,
+       "clues": []
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, gift I never opened",
+      "shop": "SwapNook",
+      "domain": "swapnook.example",
+      "link": "https://swapnook.example/item/zor-01-110",
+      "thumbnail": "zorvexa-g3.jpg",
+      "price": 490.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.75,
+        0.563
+       ],
+       "wide": 0.165,
+       "clues": []
+      }
+     },
+     {
+      "title": "Unboxing my Zorvexa sneakers",
+      "shop": "VidLoop",
+      "domain": "vidloop.example",
+      "link": "https://vidloop.example/item/zor-01-111",
+      "thumbnail": "zorvexa-g4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.724,
+        0.592
+       ],
+       "wide": 0.148,
+       "clues": []
+      }
+     },
+     {
+      "title": "Where can I buy Zorvexa sneakers?",
+      "shop": "Chatterly",
+      "domain": "chatterly.example",
+      "link": "https://chatterly.example/item/zor-01-112",
+      "thumbnail": "zorvexa-f4.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Social or video",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.244,
+        0.479
+       ],
+       "wide": 0.221,
+       "clues": [
+        [
+         0.148,
+         0.637,
+         "Glue is visible"
+        ],
+        [
+         0.571,
+         0.748,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, message us for the price",
+      "shop": "PinGarden",
+      "domain": "pingarden.example",
+      "link": "https://pingarden.example/item/zor-01-113",
+      "thumbnail": "zorvexa-f5.jpg",
+      "price": null,
+      "currency": null,
+      "condition": "",
+      "kind": "Page without a price",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.312,
+        0.475
+       ],
+       "wide": 0.19,
+       "clues": [
+        [
+         0.205,
+         0.593,
+         "Glue is visible"
+        ],
+        [
+         0.544,
+         0.757,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers AAA",
+      "shop": "LuxLoft",
+      "domain": "luxloft.example",
+      "link": "https://luxloft.example/item/zor-01-114",
+      "thumbnail": "zorvexa-f6.jpg",
+      "price": 220.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.283,
+        0.507
+       ],
+       "wide": 0.231,
+       "clues": [
+        [
+         0.188,
+         0.675,
+         "Glue is visible"
+        ],
+        [
+         0.634,
+         0.776,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers, mirror quality",
+      "shop": "MegaFinds",
+      "domain": "megafinds.example",
+      "link": "https://megafinds.example/item/zor-01-115",
+      "thumbnail": "zorvexa-f7.jpg",
+      "price": 270.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo",
+       "Shopping search"
+      ],
+      "focus": {
+       "at": [
+        0.287,
+        0.383
+       ],
+       "wide": 0.224,
+       "clues": [
+        [
+         0.147,
+         0.508,
+         "Glue is visible"
+        ],
+        [
+         0.524,
+         0.741,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa inspired sneakers",
+      "shop": "KlikMart",
+      "domain": "klikmart.example",
+      "link": "https://klikmart.example/item/zor-01-116",
+      "thumbnail": "zorvexa-f8.jpg",
+      "price": 340.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Similar photo"
+      ],
+      "focus": {
+       "at": [
+        0.254,
+        0.479
+       ],
+       "wide": 0.204,
+       "clues": [
+        [
+         0.151,
+         0.615,
+         "Glue is visible"
+        ],
+        [
+         0.528,
+         0.758,
+         "Uneven, dirty sole"
+        ]
+       ]
+      }
+     },
+     {
+      "title": "Zorvexa sneakers ZOR-01",
+      "shop": "Stride Hall",
+      "domain": "stridehall.example",
+      "link": "https://stridehall.example/item/zor-01-117",
+      "thumbnail": "zorvexa.jpg",
+      "price": 590.0,
+      "currency": "AED",
+      "condition": "",
+      "kind": "",
+      "found_by": [
+       "Same photo"
+      ],
+      "focus": {
+       "at": [
+        0.69,
+        0.565
+       ],
+       "wide": 0.13,
+       "clues": []
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

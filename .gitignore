@@ -1,0 +1,7 @@
+# accounts, photos and keys stay on this computer
+private/
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
