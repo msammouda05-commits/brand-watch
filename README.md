@@ -117,4 +117,4 @@ They check, for example, that a brand can't open another brand's pages or photos
 
 ## Credits
 
-I came up with the idea, the roles and the rules, and built it with the help of Claude, an AI assistant. The font is [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), under the SIL Open Font License (`static/font-license.txt`).
+The idea, the roles and the rules are mine. The font is [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), under the SIL Open Font License (`static/font-license.txt`).
