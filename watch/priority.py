@@ -7,8 +7,8 @@ import json
 import re
 
 HIGH, MEDIUM = 45, 20
-# Rough rates to AED, only used to spot prices that are far too low. The dirham is pegged to the dollar.
-TO_AED = {"AED": 1, "USD": 3.67, "EUR": 4.2, "GBP": 4.9, "SAR": 0.98, "TRY": 0.08, "INR": 0.04}
+# Rough rates to USD, only used to spot prices that are far too low.
+TO_USD = {"USD": 1, "AED": 0.27, "EUR": 1.14, "GBP": 1.33, "SAR": 0.27, "TRY": 0.022, "INR": 0.011}
 NOT_SHOPS = ("youtube.com", "pinterest.", "tiktok.com", "reddit.com", "wikipedia.org", "facebook.com", "instagram.com", "x.com", "linkedin.com")
 CLEAR = r"\breplica|\b1:1\b|\baaa+\b|mirror quality|first copy|master copy|\bdupe\b|super ?copy|\breps?\b"
 VAGUE = r"inspired|no box|unbranded|oem|factory"
@@ -23,8 +23,8 @@ def is_trusted(item, trusted):
 
 def share_of_retail(item, retail, retail_currency):
     """0.25 means a quarter of the retail price. None when there is no price to compare."""
-    if item["price"] and item["currency"] in TO_AED and retail_currency in TO_AED:
-        return item["price"] * TO_AED[item["currency"]] / (retail * TO_AED[retail_currency])
+    if item["price"] and item["currency"] in TO_USD and retail_currency in TO_USD:
+        return item["price"] * TO_USD[item["currency"]] / (retail * TO_USD[retail_currency])
 
 
 def rate(item, product, trusted):

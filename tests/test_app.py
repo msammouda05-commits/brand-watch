@@ -57,7 +57,7 @@ def test_a_registered_brand_only_sees_itself():
     new, manager = register("Luminelle"), example("manager")
     d = everything(new)
     assert [b["name"] for b in d["brands"]] == ["Luminelle"] and d["listings"] == d["products"] == d["requests"] == []
-    pid = new.post("/api/product", data={"name": "Ring", "retail": "500", "currency": "AED", "photo": photo()}).json["id"]
+    pid = new.post("/api/product", data={"name": "Ring", "retail": "500", "currency": "USD", "photo": photo()}).json["id"]
     assert new.post(f"/api/product/{pid}/search", json={}).json == {"found": 7, "new": 7}
     assert new.post(f"/api/product/{pid}/search", json={}).json == {"found": 8, "new": 1}
     mine = everything(new)["listings"]
@@ -110,7 +110,7 @@ def test_products():
     v = example("brand")
     pid = everything(v)["products"][0]["id"]
     assert v.post(f"/api/product/{pid}/search", json={}).json == {"found": 17, "new": 5}
-    form = {"name": "Mini bag", "retail": "500", "currency": "AED"}
+    form = {"name": "Mini bag", "retail": "500", "currency": "USD"}
     assert v.post("/api/product", data=form).status_code == 400                # no photo
     assert v.post("/api/product", data={**form, "photo": (io.BytesIO(b"no"), "x.png")}).status_code == 400
     assert len(everything(v)["products"]) == 1
@@ -129,8 +129,8 @@ def test_a_test_purchase_from_start_to_end():
     rid, taken = made["id"], [r["reference"] for r in everything(m)["requests"] if r["reference"]]
     assert made["reference"].startswith("TP-") and len(set(taken)) == len(taken) == 4
     m.post(f"/api/request/{rid}/status", json={"status": "In progress"})
-    assert m.post(f"/api/request/{rid}/result", data={"outcome": "", "currency": "AED"}).status_code == 400
-    assert m.post(f"/api/request/{rid}/result", data={"outcome": "Successful", "currency": "AED", "paid": "20", "notes": "Bought on Monday", "photos": photo()}).status_code == 200
+    assert m.post(f"/api/request/{rid}/result", data={"outcome": "", "currency": "USD"}).status_code == 400
+    assert m.post(f"/api/request/{rid}/result", data={"outcome": "Successful", "currency": "USD", "paid": "20", "notes": "Bought on Monday", "photos": photo()}).status_code == 200
     r = next(r for r in everything(b)["requests"] if r["id"] == rid)
     assert (r["status"], r["outcome"], r["verdict"]) == ("Done", "Successful", "") and b.get(f"/photo/mine/{r['details']['photos'][0]}").status_code == 200
     b.post(f"/api/request/{rid}/judge", json={"decision": "Fake"})

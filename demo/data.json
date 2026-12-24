@@ -10,7 +10,7 @@
     "name": "Aurevyq perfume",
     "code": "AUR-50",
     "retail": 465.0,
-    "currency": "AED",
+    "currency": "USD",
     "photo": "aurevyq.jpg",
     "focus": {
      "at": [
@@ -28,7 +28,7 @@
       "link": "https://luxloft.example/item/aur-50-101",
       "thumbnail": "aurevyq-f1.jpg",
       "price": 56.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -67,7 +67,7 @@
       "link": "https://megafinds.example/item/aur-50-102",
       "thumbnail": "aurevyq-f2.jpg",
       "price": 65.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -100,7 +100,7 @@
       "link": "https://klikmart.example/item/aur-50-103",
       "thumbnail": "aurevyq-f3.jpg",
       "price": 84.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -133,7 +133,7 @@
       "link": "https://dealora.example/item/aur-50-104",
       "thumbnail": "aurevyq-f4.jpg",
       "price": 98.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -167,7 +167,7 @@
       "link": "https://buybarn.example/item/aur-50-105",
       "thumbnail": "aurevyq-f5.jpg",
       "price": 120.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -205,7 +205,7 @@
       "link": "https://aurevyq.example/item/aur-50-106",
       "thumbnail": "aurevyq.jpg",
       "price": 465.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -228,7 +228,7 @@
       "link": "https://maisonlumen.example/item/aur-50-107",
       "thumbnail": "aurevyq.jpg",
       "price": 465.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -250,7 +250,7 @@
       "link": "https://bazario.example/item/aur-50-108",
       "thumbnail": "aurevyq-g1.jpg",
       "price": 295.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "Used",
       "kind": "",
       "found_by": [
@@ -272,7 +272,7 @@
       "link": "https://trenddepo.example/item/aur-50-109",
       "thumbnail": "aurevyq-g2.jpg",
       "price": 410.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -294,7 +294,7 @@
       "link": "https://swapnook.example/item/aur-50-110",
       "thumbnail": "aurevyq-g3.jpg",
       "price": 365.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -409,7 +409,7 @@
       "link": "https://vendora.example/item/aur-50-114",
       "thumbnail": "aurevyq-f6.jpg",
       "price": 155.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -442,7 +442,7 @@
       "link": "https://shopharbor.example/item/aur-50-115",
       "thumbnail": "aurevyq-f7.jpg",
       "price": 190.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -476,7 +476,7 @@
       "link": "https://pazarplus.example/item/aur-50-116",
       "thumbnail": "aurevyq-f8.jpg",
       "price": 240.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -509,7 +509,7 @@
       "link": "https://gallerynord.example/item/aur-50-117",
       "thumbnail": "aurevyq.jpg",
       "price": 440.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -539,7 +539,7 @@
     "name": "Fyravo headphones",
     "code": "FYR-200",
     "retail": 399.0,
-    "currency": "AED",
+    "currency": "USD",
     "photo": "fyravo.jpg",
     "focus": {
      "at": [
@@ -557,7 +557,7 @@
       "link": "https://megafinds.example/item/fyr-200-101",
       "thumbnail": "fyravo-f1.jpg",
       "price": 53.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -596,7 +596,7 @@
       "link": "https://klikmart.example/item/fyr-200-102",
       "thumbnail": "fyravo-f2.jpg",
       "price": 61.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -629,7 +629,7 @@
       "link": "https://dealora.example/item/fyr-200-103",
       "thumbnail": "fyravo-f3.jpg",
       "price": 77.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -657,7 +657,7 @@
       "link": "https://buybarn.example/item/fyr-200-104",
       "thumbnail": "fyravo-f4.jpg",
       "price": 89.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -691,7 +691,7 @@
       "link": "https://vendora.example/item/fyr-200-105",
       "thumbnail": "fyravo-f5.jpg",
       "price": 110.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -729,7 +729,7 @@
       "link": "https://fyravo.example/item/fyr-200-106",
       "thumbnail": "fyravo.jpg",
       "price": 399.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -752,7 +752,7 @@
       "link": "https://maisonlumen.example/item/fyr-200-107",
       "thumbnail": "fyravo.jpg",
       "price": 399.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -774,7 +774,7 @@
       "link": "https://bazario.example/item/fyr-200-108",
       "thumbnail": "fyravo-g1.jpg",
       "price": 250.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "Used",
       "kind": "",
       "found_by": [
@@ -796,7 +796,7 @@
       "link": "https://trenddepo.example/item/fyr-200-109",
       "thumbnail": "fyravo-g2.jpg",
       "price": 350.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -818,7 +818,7 @@
       "link": "https://swapnook.example/item/fyr-200-110",
       "thumbnail": "fyravo-g3.jpg",
       "price": 315.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -933,7 +933,7 @@
       "link": "https://shopharbor.example/item/fyr-200-114",
       "thumbnail": "fyravo-f6.jpg",
       "price": 135.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -966,7 +966,7 @@
       "link": "https://pazarplus.example/item/fyr-200-115",
       "thumbnail": "fyravo-f7.jpg",
       "price": 170.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -995,7 +995,7 @@
       "link": "https://souqlane.example/item/fyr-200-116",
       "thumbnail": "fyravo-f8.jpg",
       "price": 215.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1028,7 +1028,7 @@
       "link": "https://gallerynord.example/item/fyr-200-117",
       "thumbnail": "fyravo.jpg",
       "price": 380.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1058,7 +1058,7 @@
     "name": "Nuvyq lipstick",
     "code": "NUV-07",
     "retail": 90.0,
-    "currency": "AED",
+    "currency": "USD",
     "photo": "nuvyq.jpg",
     "focus": {
      "at": [
@@ -1076,7 +1076,7 @@
       "link": "https://klikmart.example/item/nuv-07-101",
       "thumbnail": "nuvyq-f1.jpg",
       "price": 13.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1115,7 +1115,7 @@
       "link": "https://dealora.example/item/nuv-07-102",
       "thumbnail": "nuvyq-f2.jpg",
       "price": 15.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1153,7 +1153,7 @@
       "link": "https://buybarn.example/item/nuv-07-103",
       "thumbnail": "nuvyq-f3.jpg",
       "price": 19.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1191,7 +1191,7 @@
       "link": "https://vendora.example/item/nuv-07-104",
       "thumbnail": "nuvyq-f4.jpg",
       "price": 21.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1225,7 +1225,7 @@
       "link": "https://shopharbor.example/item/nuv-07-105",
       "thumbnail": "nuvyq-f5.jpg",
       "price": 26.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1263,7 +1263,7 @@
       "link": "https://nuvyq.example/item/nuv-07-106",
       "thumbnail": "nuvyq.jpg",
       "price": 90.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1286,7 +1286,7 @@
       "link": "https://maisonlumen.example/item/nuv-07-107",
       "thumbnail": "nuvyq.jpg",
       "price": 90.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1308,7 +1308,7 @@
       "link": "https://bazario.example/item/nuv-07-108",
       "thumbnail": "nuvyq-g1.jpg",
       "price": 57.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "Used",
       "kind": "",
       "found_by": [
@@ -1330,7 +1330,7 @@
       "link": "https://trenddepo.example/item/nuv-07-109",
       "thumbnail": "nuvyq-g2.jpg",
       "price": 79.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1352,7 +1352,7 @@
       "link": "https://swapnook.example/item/nuv-07-110",
       "thumbnail": "nuvyq-g3.jpg",
       "price": 71.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1467,7 +1467,7 @@
       "link": "https://pazarplus.example/item/nuv-07-114",
       "thumbnail": "nuvyq-f6.jpg",
       "price": 32.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1500,7 +1500,7 @@
       "link": "https://souqlane.example/item/nuv-07-115",
       "thumbnail": "nuvyq-f7.jpg",
       "price": 39.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1539,7 +1539,7 @@
       "link": "https://outletnest.example/item/nuv-07-116",
       "thumbnail": "nuvyq-f8.jpg",
       "price": 49.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1572,7 +1572,7 @@
       "link": "https://gallerynord.example/item/nuv-07-117",
       "thumbnail": "nuvyq.jpg",
       "price": 86.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1602,7 +1602,7 @@
     "name": "Vynqora watch",
     "code": "VYN-40",
     "retail": 800.0,
-    "currency": "AED",
+    "currency": "USD",
     "photo": "vynqora.jpg",
     "focus": {
      "at": [
@@ -1620,7 +1620,7 @@
       "link": "https://dealora.example/item/vyn-40-101",
       "thumbnail": "vynqora-f1.jpg",
       "price": 96.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1659,7 +1659,7 @@
       "link": "https://buybarn.example/item/vyn-40-102",
       "thumbnail": "vynqora-f2.jpg",
       "price": 110.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1692,7 +1692,7 @@
       "link": "https://vendora.example/item/vyn-40-103",
       "thumbnail": "vynqora-f3.jpg",
       "price": 145.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1725,7 +1725,7 @@
       "link": "https://shopharbor.example/item/vyn-40-104",
       "thumbnail": "vynqora-f4.jpg",
       "price": 170.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1759,7 +1759,7 @@
       "link": "https://pazarplus.example/item/vyn-40-105",
       "thumbnail": "vynqora-f5.jpg",
       "price": 210.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1797,7 +1797,7 @@
       "link": "https://vynqora.example/item/vyn-40-106",
       "thumbnail": "vynqora.jpg",
       "price": 800.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1820,7 +1820,7 @@
       "link": "https://maisonlumen.example/item/vyn-40-107",
       "thumbnail": "vynqora.jpg",
       "price": 800.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1842,7 +1842,7 @@
       "link": "https://bazario.example/item/vyn-40-108",
       "thumbnail": "vynqora-g1.jpg",
       "price": 505.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "Used",
       "kind": "",
       "found_by": [
@@ -1864,7 +1864,7 @@
       "link": "https://trenddepo.example/item/vyn-40-109",
       "thumbnail": "vynqora-g2.jpg",
       "price": 705.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -1886,7 +1886,7 @@
       "link": "https://swapnook.example/item/vyn-40-110",
       "thumbnail": "vynqora-g3.jpg",
       "price": 630.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2001,7 +2001,7 @@
       "link": "https://souqlane.example/item/vyn-40-114",
       "thumbnail": "vynqora-f6.jpg",
       "price": 265.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2034,7 +2034,7 @@
       "link": "https://outletnest.example/item/vyn-40-115",
       "thumbnail": "vynqora-f7.jpg",
       "price": 330.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2068,7 +2068,7 @@
       "link": "https://luxloft.example/item/vyn-40-116",
       "thumbnail": "vynqora-f8.jpg",
       "price": 415.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2101,7 +2101,7 @@
       "link": "https://gallerynord.example/item/vyn-40-117",
       "thumbnail": "vynqora.jpg",
       "price": 760.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2131,7 +2131,7 @@
     "name": "Vyrello tote",
     "code": "VYR-12",
     "retail": 1690.0,
-    "currency": "AED",
+    "currency": "USD",
     "photo": "vyrello.jpg",
     "focus": {
      "at": [
@@ -2149,7 +2149,7 @@
       "link": "https://luxloft.example/item/vyr-12-101",
       "thumbnail": "vyrello-f1.jpg",
       "price": 210.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2188,7 +2188,7 @@
       "link": "https://vendora.example/item/vyr-12-102",
       "thumbnail": "vyrello-f2.jpg",
       "price": 260.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2226,7 +2226,7 @@
       "link": "https://megafinds.example/item/vyr-12-103",
       "thumbnail": "vyrello-f3.jpg",
       "price": 325.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2264,7 +2264,7 @@
       "link": "https://klikmart.example/item/vyr-12-104",
       "thumbnail": "vyrello-f4.jpg",
       "price": 375.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2303,7 +2303,7 @@
       "link": "https://dealora.example/item/vyr-12-105",
       "thumbnail": "vyrello-f5.jpg",
       "price": 460.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2336,7 +2336,7 @@
       "link": "https://vyrello.example/item/vyr-12-106",
       "thumbnail": "vyrello.jpg",
       "price": 1690.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2359,7 +2359,7 @@
       "link": "https://maisonlumen.example/item/vyr-12-107",
       "thumbnail": "vyrello.jpg",
       "price": 1690.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2381,7 +2381,7 @@
       "link": "https://bazario.example/item/vyr-12-108",
       "thumbnail": "vyrello-g1.jpg",
       "price": 1065.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "Used",
       "kind": "",
       "found_by": [
@@ -2403,7 +2403,7 @@
       "link": "https://trenddepo.example/item/vyr-12-109",
       "thumbnail": "vyrello-g2.jpg",
       "price": 1485.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2425,7 +2425,7 @@
       "link": "https://swapnook.example/item/vyr-12-110",
       "thumbnail": "vyrello-g3.jpg",
       "price": 1335.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2540,7 +2540,7 @@
       "link": "https://buybarn.example/item/vyr-12-114",
       "thumbnail": "vyrello-f6.jpg",
       "price": 580.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2578,7 +2578,7 @@
       "link": "https://shopharbor.example/item/vyr-12-115",
       "thumbnail": "vyrello-f7.jpg",
       "price": 715.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2612,7 +2612,7 @@
       "link": "https://pazarplus.example/item/vyr-12-116",
       "thumbnail": "vyrello-f8.jpg",
       "price": 900.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2645,7 +2645,7 @@
       "link": "https://gallerynord.example/item/vyr-12-117",
       "thumbnail": "vyrello.jpg",
       "price": 1605.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2675,7 +2675,7 @@
     "name": "Zorvexa sneakers",
     "code": "ZOR-01",
     "retail": 620.0,
-    "currency": "AED",
+    "currency": "USD",
     "photo": "zorvexa.jpg",
     "focus": {
      "at": [
@@ -2693,7 +2693,7 @@
       "link": "https://vendora.example/item/zor-01-101",
       "thumbnail": "zorvexa-f1.jpg",
       "price": 91.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2732,7 +2732,7 @@
       "link": "https://shopharbor.example/item/zor-01-102",
       "thumbnail": "zorvexa-f2.jpg",
       "price": 105.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2765,7 +2765,7 @@
       "link": "https://pazarplus.example/item/zor-01-103",
       "thumbnail": "zorvexa-f3.jpg",
       "price": 130.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2798,7 +2798,7 @@
       "link": "https://souqlane.example/item/zor-01-104",
       "thumbnail": "zorvexa-f4.jpg",
       "price": 145.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2832,7 +2832,7 @@
       "link": "https://outletnest.example/item/zor-01-105",
       "thumbnail": "zorvexa-f5.jpg",
       "price": 175.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2865,7 +2865,7 @@
       "link": "https://zorvexa.example/item/zor-01-106",
       "thumbnail": "zorvexa.jpg",
       "price": 620.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2888,7 +2888,7 @@
       "link": "https://maisonlumen.example/item/zor-01-107",
       "thumbnail": "zorvexa.jpg",
       "price": 620.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2910,7 +2910,7 @@
       "link": "https://bazario.example/item/zor-01-108",
       "thumbnail": "zorvexa-g1.jpg",
       "price": 390.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "Used",
       "kind": "",
       "found_by": [
@@ -2932,7 +2932,7 @@
       "link": "https://trenddepo.example/item/zor-01-109",
       "thumbnail": "zorvexa-g2.jpg",
       "price": 545.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -2954,7 +2954,7 @@
       "link": "https://swapnook.example/item/zor-01-110",
       "thumbnail": "zorvexa-g3.jpg",
       "price": 490.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -3064,7 +3064,7 @@
       "link": "https://luxloft.example/item/zor-01-114",
       "thumbnail": "zorvexa-f6.jpg",
       "price": 220.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -3097,7 +3097,7 @@
       "link": "https://megafinds.example/item/zor-01-115",
       "thumbnail": "zorvexa-f7.jpg",
       "price": 270.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -3131,7 +3131,7 @@
       "link": "https://klikmart.example/item/zor-01-116",
       "thumbnail": "zorvexa-f8.jpg",
       "price": 340.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [
@@ -3164,7 +3164,7 @@
       "link": "https://stridehall.example/item/zor-01-117",
       "thumbnail": "zorvexa.jpg",
       "price": 590.0,
-      "currency": "AED",
+      "currency": "USD",
       "condition": "",
       "kind": "",
       "found_by": [

@@ -106,23 +106,23 @@ def fill():
     y, z, f = people["Vynqora"], people["Zorvexa"], people["Fyravo"]
 
     r = support.create(v, v["brand_id"], "Test purchase", "Vyrello tote at Marigold Arcade", "Please look at where the name is, and ask for a receipt.", country="Türkiye", product_id=product("Vyrello"),
-                       details={"Shop": "Marigold Arcade, stand 14", "Address": "Second floor, next to the stairs", "Quantity": 1, "Maximum budget": "500 AED", "Needed by": "No date"})
+                       details={"Shop": "Marigold Arcade, stand 14", "Address": "Second floor, next to the stairs", "Quantity": 1, "Maximum budget": "500 USD", "Needed by": "No date"})
     db.days_ago = 7
     support.set_status(BOSS, r, "In progress")
     support.reply(BOSS, r, "A buyer will visit this week. I'll add the photos here.")
     db.days_ago = 2
-    support.purchase_result(BOSS, r, "Successful", 340, "AED", "The name is on a metal plate on the front, yours is on the tag. No receipt was given.", [photo("vyrello-f2.jpg"), photo("vyrello-f4.jpg"), photo("vyrello-f8.jpg")])
+    support.purchase_result(BOSS, r, "Successful", 340, "USD", "The name is on a metal plate on the front, yours is on the tag. No receipt was given.", [photo("vyrello-f2.jpg"), photo("vyrello-f4.jpg"), photo("vyrello-f8.jpg")])
     db.days_ago = 1
     support.judge_purchase(v, r, "Fake")
     support.reply(v, r, "Thank you. Can we find out who supplies this stand?")
 
     db.days_ago = 6
     r = support.create(v, v["brand_id"], "Test purchase", "Vyrello tote at Old Lantern Market", "Any bag with our name on it, please.", country="Morocco", product_id=product("Vyrello"),
-                       details={"Shop": "Old Lantern Market, last row", "Address": "Next to the north gate", "Quantity": 1, "Maximum budget": "400 AED", "Needed by": "No date"})
+                       details={"Shop": "Old Lantern Market, last row", "Address": "Next to the north gate", "Quantity": 1, "Maximum budget": "400 USD", "Needed by": "No date"})
     db.days_ago = 4
     support.set_status(BOSS, r, "In progress")
     db.days_ago = 3
-    support.purchase_result(BOSS, r, "Not successful", 0, "AED", "The stand was closed on both visits. We can try again next month.")
+    support.purchase_result(BOSS, r, "Not successful", 0, "USD", "The stand was closed on both visits. We can try again next month.")
 
     db.days_ago = 5
     r = support.create(y, y["brand_id"], "Help in a country", "Register with customs", "We'd like customs to stop copies of our watch.", country="Tunisia", product_id=product("Vynqora"), details={"Urgent": "No"})
@@ -138,7 +138,7 @@ def fill():
     support.reply(BOSS, r, "I asked a contact in Nairobi to have a look on Saturday.")
     db.days_ago = 1
     support.create(z, z["brand_id"], "Test purchase", "Zorvexa sneakers at Harbour Kicks", "Compare the heel with the official photo, ours is blue.", country="United Arab Emirates", product_id=product("Zorvexa"),
-                   details={"Shop": "Harbour Kicks", "Address": "Unit 7, Old Harbour Walk", "Quantity": 1, "Maximum budget": "250 AED", "Needed by": "No date"})
+                   details={"Shop": "Harbour Kicks", "Address": "Unit 7, Old Harbour Walk", "Quantity": 1, "Maximum budget": "250 USD", "Needed by": "No date"})
     support.create(n, n["brand_id"], "Question", "Used lipsticks", "How should we treat used lipsticks with a very low price?", product_id=product("Nuvyq"))
     db.days_ago = 0
     support.flag(BOSS, listing("Vyrello", "factory price"), "Another brand reported this shop last month. Look at the name and the tag.")

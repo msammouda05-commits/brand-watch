@@ -23,7 +23,7 @@ from flask import Flask, abort, g, has_request_context, jsonify, render_template
 
 from demo import world
 from watch import db, support
-from watch.priority import HIGH, TO_AED, level, rate, share_of_retail
+from watch.priority import HIGH, TO_USD, level, rate, share_of_retail
 from watch.search import tidy
 
 HERE = Path(__file__).parent
@@ -266,7 +266,7 @@ def everything():
             requests.append({**r, "details": json.loads(r["details"]), "brand": b["name"]})
     listings.sort(key=lambda x: (not x["flagged_by"], 0 if x["flagged_by"] else -x["priority"], x["share"] if x["share"] is not None else 9))
     requests.sort(key=lambda r: r["updated_at"], reverse=True)
-    return jsonify(user={"role": user["role"], "email": user["username"]}, brands=brands, products=products, listings=listings, requests=requests, high=HIGH, countries=COUNTRIES, currencies=list(TO_AED))
+    return jsonify(user={"role": user["role"], "email": user["username"]}, brands=brands, products=products, listings=listings, requests=requests, high=HIGH, countries=COUNTRIES, currencies=list(TO_USD))
 
 
 # ---------- products ----------
@@ -283,7 +283,7 @@ def save_product():
         retail = float(form.get("retail", ""))
     except ValueError:
         retail = 0
-    if not name or not 0 < retail < 1e9 or currency not in TO_AED:
+    if not name or not 0 < retail < 1e9 or currency not in TO_USD:
         raise ValueError("Fill in the name and the normal price.")
     data = photo.read() if photo else None
     if form.get("id"):
@@ -382,7 +382,7 @@ def status(request_id):
 @app.post("/api/request/<int:request_id>/result")
 def result(request_id):
     form = request.form
-    if form.get("currency") not in TO_AED:
+    if form.get("currency") not in TO_USD:
         raise ValueError("Choose the currency.")
     photos = [p.read() for p in request.files.getlist("photos") if p.filename][:6]
     support.purchase_result(me(), request_id, form.get("outcome"), float(form.get("paid") or 0), form["currency"], form.get("notes", ""), photos)
